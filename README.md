@@ -112,6 +112,7 @@ python3 claude_ip_check.py --json         # 输出结构化 JSON 供脚本/CI �
 - **链式静态住宅出口一键配置（999★）**：[0xkaka/homeport](https://github.com/0xkaka/homeport) — 中转机 + 干净家宽落地，一键导出 6 客户端配置
 - **Claude 20 域名防漏分流规则拆解**：[Claude 分流规则完整清单与封号原因排查](https://vpsding.com/blog/articles/claude-split-routing-rules-anti-ban)
 - **适合 Claude 的干净低风控 VPS 实时筛选**：[Claude VPS 推荐](https://vpsding.com/claude-vps/) · [双 ISP 住宅 IP VPS](https://vpsding.com/isp/)
+- **新 VPS 到手防锁死安全加固（AI 一键提示词）**：[新 VPS AI 一键加固提示词生成器](https://vpsding.com/init/) — 免填 IP/密码，22 项 SSH / UFW / Fail2ban / BBR / ZRAM / 防爆盘勾选，直接丢给 Claude Code / Codex / Cursor 实操
 - **24 家海外 VPS 实时补货监控清单**：[0xkaka/vps-guide](https://github.com/0xkaka/vps-guide) · [VPS叮实时库存看板](https://vpsding.com/)
 
 ---
