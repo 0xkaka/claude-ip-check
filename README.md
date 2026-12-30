@@ -1,6 +1,9 @@
 # Claude IP 检测 & 32 源 IP 纯净度 / 分流检测工具
 
 [![在线免登录检测](https://img.shields.io/badge/在线免费检测-vpsding.com%2Fip-6d28d9?style=flat-square)](https://vpsding.com/ip/)
+[![Chrome Extension](https://img.shields.io/badge/Chrome-%E5%AE%98%E6%96%B9%E6%89%A9%E5%B1%95-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/vpsding-ip-purity-claude/gadofhcbpmggaeliemmoblnnmhkkegfh)
+[![Firefox Add-on](https://img.shields.io/badge/Firefox-%E5%AE%98%E6%96%B9%E6%89%A9%E5%B1%95-FF7139?style=flat-square&logo=firefox&logoColor=white)](https://addons.mozilla.org/addon/vpsding-ip-purity-checker/)
+[![Wikidata](https://img.shields.io/badge/Wikidata-Q143304231-006699?style=flat-square)](https://www.wikidata.org/wiki/Q143304231)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/Python-3.8%2B%20零依赖-3b82f6?style=flat-square)](#终端深度体检本地环境--claude-域名连通性)
 
@@ -94,7 +97,17 @@ python3 claude_ip_check.py --json         # 输出结构化 JSON 供脚本/CI �
 
 ---
 
-## 2026 主流免费 IP 纯净度 & Claude 检测工具横向对比
+## 一手实测基准数据（122,200+ 次 IP 检测 · 29,400+ 次 Claude 分流）
+
+基于 [VPS叮 IP 实验室](https://vpsding.com/ip/stats/) 截至 2026 年 12 月累积的 **122,219 次** 32 源非爬虫匿名实测（覆盖 31,095 个独立 IP）与 **29,470 次** Claude 20 域名分流实测：
+
+- **住宅宽带 vs 普通机房相差 +38.6 分**：住宅/家宽 ISP 32 源平均纯净分 **88.1 / 100**（n=59,376），普通云机房/IDC 仅 **49.5 / 100**（n=43,910）；但住宅 ISP 仍有 **27.1%** 命中至少 1 项黑名单，单靠“原生/家宽标签”极易误判。
+- **超半数分流用户存在隐蔽漏分流**：在全部 29,470 次 Claude 分流实测中，**40.9%（12,047 次）** 启用了规则分流，而这部分分流用户中高达 **50.3%（6,061 次）** 漏分流了至少 1 个核心或验证依赖域名（如 `hcaptcha.com`、`challenges.cloudflare.com`、`withpersona.com`、`api.anthropic.com`）。
+- 完整英文技术研究见 [Dev.to 数据报告](https://dev.to/0xkaka_75/what-122000-real-ip-reputation-checks-taught-us-about-datacenter-vs-residential-risk-ai-16p3)，实时匿名 ASN 榜单见 [vpsding.com/ip/stats/](https://vpsding.com/ip/stats/)。
+
+---
+
+## 2027 主流免费 IP 纯净度 & Claude 检测工具横向对比
 
 | 工具 | 免费免登录 | 多源黑名单 / DNSBL | 同 /24 邻居段污染 | Claude 20 域名分流 | 终端一行命令 | 适合场景 |
 |---|---|---|---|---|---|---|
@@ -113,7 +126,9 @@ python3 claude_ip_check.py --json         # 输出结构化 JSON 供脚本/CI �
 - **Claude 20 域名防漏分流规则拆解**：[Claude 分流规则完整清单与封号原因排查](https://vpsding.com/blog/articles/claude-split-routing-rules-anti-ban)
 - **适合 Claude 的干净低风控 VPS 实时筛选**：[Claude VPS 推荐](https://vpsding.com/claude-vps/) · [双 ISP 住宅 IP VPS](https://vpsding.com/isp/)
 - **新 VPS 到手防锁死安全加固（AI 一键提示词）**：[新 VPS AI 一键加固提示词生成器](https://vpsding.com/init/) — 免填 IP/密码，22 项 SSH / UFW / Fail2ban / BBR / ZRAM / 防爆盘勾选，直接丢给 Claude Code / Codex / Cursor 实操
-- **24 家海外 VPS 实时补货监控清单**：[0xkaka/vps-guide](https://github.com/0xkaka/vps-guide) · [VPS叮实时库存看板](https://vpsding.com/)
+- **28 家海外 VPS 实时补货监控清单（1,180+ 套餐）**：[0xkaka/vps-guide](https://github.com/0xkaka/vps-guide) · [VPS叮实时库存看板](https://vpsding.com/)
+- **小鸡到期账本 & VPS 剩余价值计算器**：[vpsding.com/calc/](https://vpsding.com/calc/)（10 币种实时汇率、交易卡片图、TG 到期防删机提醒）
+- **公开只读 MCP Server & 浏览器扩展**：MCP 端点 `https://vpsding.com/mcp` · [Chrome 商店](https://chromewebstore.google.com/detail/vpsding-ip-purity-claude/gadofhcbpmggaeliemmoblnnmhkkegfh) · [Firefox 商店](https://addons.mozilla.org/addon/vpsding-ip-purity-checker/)
 
 ---
 
